@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Us - Helping Hands NGO</title>
+
+<style>
+/* HEADER BAR */
+#mainHeader{
+    background:linear-gradient(to right, #b30000, #ff0033);
+    padding:10px 30px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* LOGO PART */
+#logoBox{
+    display:flex;
+    align-items:center;
+}
+
+#logoBox img{
+    width:70px;
+    height:70px;
+    border-radius:12px;
+    background:white;
+    padding:5px;
+}
+
+#siteTitle{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    margin-left:15px;
+}
+
+/* MENU */
+#menuBar a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+    font-size:18px;
+    font-weight:500;
+}
+
+#menuBar a:hover{
+    color:yellow;
+}
+</style>
+
+
+<script>
+function submitForm(){
+    alert("Thank you for contacting Helping Hands NGO ❤️\nWe will contact you soon!");
+}
+</script>
+</head>
+
+<body>
+
+<div id="mainHeader">
+
+    <div id="logoBox">
+        <img src="SVH Logo.png">
+        <div id="siteTitle">Helping Hands NGO</div>
+    </div>
+
+    <div id="menuBar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Our Work</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+</div>
+
+<section id="contact">
+    <h1>Contact Us</h1>
+
+    <div class="form-box">
+        <form onsubmit="submitForm(); return false;">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <br>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+</body>
+</html>
